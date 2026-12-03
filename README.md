@@ -1,68 +1,99 @@
-<!-- Profile README: concise project directory for 404x.io -->
+<!--
+  Jason Hu | GitHub Profile
+  Personal engineering notes and projects: https://www.404x.io
+-->
 
 <div align="center">
 
 <img src="assets/profile-banner.svg" alt="Jason Hu — Cloud & Infrastructure Architect" width="100%" />
 
-### Jason Hu
-**Cloud & Infrastructure Architect · Former Microsoft Engineer**
+<br />
 
-Enterprise Cloud · Platform Engineering · Infrastructure · Security
+<strong>Cloud & Infrastructure Architect</strong><br />
+<sub>Former Microsoft Engineer · Cloud Platforms · Linux · Platform Engineering · Security</sub>
 
-[![Website](https://img.shields.io/badge/Website-404x.io-20C997?style=flat&logo=googlechrome&logoColor=white)](https://www.404x.io)
-[![GitHub](https://img.shields.io/badge/GitHub-Jas0n0ss-181717?style=flat&logo=github)](https://github.com/Jas0n0ss)
+<br /><br />
+
+<a href="https://www.404x.io"><img src="https://img.shields.io/badge/WEB-404x.io-56d6a3?style=flat-square&labelColor=111820" alt="404x.io" /></a>
+<a href="https://github.com/Jas0n0ss"><img src="https://img.shields.io/badge/GITHUB-Jas0n0ss-c9d1d9?style=flat-square&logo=github&logoColor=white&labelColor=111820" alt="GitHub" /></a>
 
 </div>
 
 ---
 
-12+ years across Linux infrastructure, cloud architecture, and enterprise IT operations. Experience spanning Microsoft, G42, and Momentum — designing and operating secure, resilient cloud and infrastructure platforms.
+## About
 
-**Focus:** Azure & multi-cloud · Linux · Kubernetes · Platform Engineering · Automation · Cloud Security · SRE
+I'm a cloud and infrastructure architect with **12+ years of experience** spanning Linux engineering, enterprise infrastructure, cloud services, and technical operations. My background includes engineering and customer-facing roles at **Microsoft**, followed by cloud and infrastructure work with **G42** and **Momentum**.
 
-## 404x.io — Projects
+I work across the full infrastructure lifecycle: understanding business and application requirements, shaping architecture, building and migrating platforms, improving security, and supporting production operations. My hands-on experience is rooted in Linux and Microsoft Azure, with additional exposure to Tencent Cloud and Alibaba Cloud.
+
+A recurring part of my work is making complex environments easier to operate: standardising infrastructure, automating routine tasks, improving observability, reducing operational risk, and designing systems that can recover cleanly when things fail. I’m particularly interested in the boundary between cloud architecture, platform engineering, SRE, and infrastructure security.
+
+```text
+$ whoami
+Jason Hu — Cloud & Infrastructure Architect
+
+$ focus
+cloud architecture | linux | platform engineering
+automation | reliability | infrastructure security
+```
+
+## 404x.io — Project Index
+
+A collection of practical tools, technical references, and small services built around infrastructure, networking, operations, and everyday engineering needs.
+
+| Project | Description | |
+|---|---|:---:|
+| **Kubernetes Handbook** | A structured reference for cluster setup, networking, storage, scheduling, troubleshooting, and day-to-day Kubernetes operations. | [OPEN](https://k8s.404x.io) |
+| **NetScope Toolbox** | Network and domain diagnostics covering public IP, geolocation, DNS-over-HTTPS, RDAP, email authentication, and subnet calculations. | [OPEN](https://lsp.404x.io) |
+| **OS Image Index** | A curated index of operating-system images for Windows, Linux, and virtualisation platforms. | [OPEN](https://os.404x.io) |
+| **CarMsg Parking Code** | Generates multilingual parking QR stickers so a vehicle owner can be contacted by call or message. Data handling is designed around client-side generation. | [OPEN](https://parking.404x.io) |
+| **Certificate Panel** | A focused interface for certificate issuance and TLS certificate-expiry monitoring, with access protected by HTTP Basic Authentication. | [OPEN](https://ssl.404x.io) |
+| **FX Board** | Live exchange-rate reference and quick multi-currency conversion for travel and cross-border payments. | [OPEN](https://rate.404x.io) |
+
+## Code & Engineering
+
+Selected repositories covering infrastructure automation, cloud tooling, deployment, and systems engineering.
+
+| Repository | Area | |
+|---|---|:---:|
+| [Cloudflare DNS Manager](https://github.com/Jas0n0ss/Cloudflare-DNS-Manager) | Cloudflare API, DNS records, DDNS, containerised deployment | [CODE](https://github.com/Jas0n0ss/Cloudflare-DNS-Manager) |
+| [Azure VM Quick Setup](https://github.com/Jas0n0ss/azvms.sh) | Azure CLI, Bash, repeatable VM provisioning | [CODE](https://github.com/Jas0n0ss/azvms.sh) |
+| [Docker SQL AG](https://github.com/Jas0n0ss/Docker-SQL-AG) | Docker and SQL Server availability-group lab | [CODE](https://github.com/Jas0n0ss/Docker-SQL-AG) |
+| [PXE Boot](https://github.com/Jas0n0ss/pxeboot) | Network boot and operating-system deployment | [CODE](https://github.com/Jas0n0ss/pxeboot) |
+| [ESXi Custom ISO](https://github.com/Jas0n0ss/exsi-customize-iso) | VMware ESXi installation-media customisation | [CODE](https://github.com/Jas0n0ss/exsi-customize-iso) |
+| [Nginx Migration](https://github.com/Jas0n0ss/nginx-migration) | Nginx configuration and migration work | [CODE](https://github.com/Jas0n0ss/nginx-migration) |
+| [OpenWrt Theme Scalex](https://github.com/Jas0n0ss/Openwrt-Theme-Scalex) | OpenWrt interface customisation | [CODE](https://github.com/Jas0n0ss/Openwrt-Theme-Scalex) |
+
+## Technical Stack
 
 <div align="center">
 
-| | Project | Description | Live |
-|:--:|---|---|:--:|
-| ☸️ | **Kubernetes Handbook** | Practical Kubernetes guide, labs, networking, storage and operations. | [k8s.404x.io](https://k8s.404x.io) |
-| 🌐 | **NetScope Toolbox** | IP, geolocation, DNS, RDAP, email diagnostics and subnet tools. | [lsp.404x.io](https://lsp.404x.io) |
-| 💿 | **OS Image Index** | Windows, Linux and virtualization OS image catalogue. | [os.404x.io](https://os.404x.io) |
-| 🚗 | **CarMsg Parking Code** | Multilingual parking QR stickers with privacy-first, client-side generation. | [parking.404x.io](https://parking.404x.io) |
-| 🔐 | **Certificate Panel** | TLS certificate issuance and expiry monitoring. | [ssl.404x.io](https://ssl.404x.io) |
-| 💱 | **FX Board** | Live exchange rates and multi-currency conversion. | [rate.404x.io](https://rate.404x.io) |
+[![Technologies](https://skillicons.dev/icons?i=azure,kubernetes,docker,terraform,ansible,linux,bash,python,git,github,gitlab,prometheus,grafana,nginx,mysql,redis&perline=8)](https://skillicons.dev)
 
 </div>
 
-## Engineering Projects
+**Cloud:** Microsoft Azure, Tencent Cloud, Alibaba Cloud  
+**Infrastructure:** RHEL, Ubuntu, Debian, Windows Server, VMware  
+**Platform & Automation:** Kubernetes, Docker, Terraform, Ansible, GitLab CI/CD, Python, Bash  
+**Security & Networking:** IAM, PAM, WAF, NSG, firewalls, DNS, load balancing, vulnerability management  
+**Observability:** Prometheus, Grafana, ELK Stack
 
-| | Project | Stack / Area | Repository |
-|:--:|---|---|:--:|
-| ☁️ | **Cloudflare DNS Manager** | Cloudflare API · DNS · DDNS · Docker | [Source](https://github.com/Jas0n0ss/Cloudflare-DNS-Manager) |
-| ⚙️ | **Azure VM Quick Setup** | Azure CLI · Bash · Linux | [Source](https://github.com/Jas0n0ss/azvms.sh) |
-| 🐳 | **Docker SQL AG** | Docker · SQL Server · Availability Groups | [Source](https://github.com/Jas0n0ss/Docker-SQL-AG) |
-| 📡 | **PXE Boot** | Network boot · OS deployment | [Source](https://github.com/Jas0n0ss/pxeboot) |
-| 🧰 | **ESXi Custom ISO** | VMware · ISO customization | [Source](https://github.com/Jas0n0ss/exsi-customize-iso) |
-| 🔧 | **Nginx Migration** | Nginx · Infrastructure migration | [Source](https://github.com/Jas0n0ss/nginx-migration) |
-| 🎨 | **OpenWrt Theme Scalex** | OpenWrt · UI customization | [Source](https://github.com/Jas0n0ss/Openwrt-Theme-Scalex) |
-
-## Technology
+## GitHub Activity
 
 <div align="center">
 
-[![Stack](https://skillicons.dev/icons?i=azure,kubernetes,docker,terraform,ansible,linux,bash,python,git,github,gitlab,prometheus,grafana,nginx,mysql,redis&perline=8)](https://skillicons.dev)
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=Jas0n0ss&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub statistics" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jas0n0ss&layout=compact&hide_border=true&theme=transparent&langs_count=6" alt="Most used languages" />
 
 </div>
 
-**Also:** Tencent Cloud · Alibaba Cloud · RHEL · ELK · Cloudflare · IAM/PAM · WAF · n8n
-
-## Connect
-
-[🌐 404x.io](https://www.404x.io) · [💻 GitHub](https://github.com/Jas0n0ss)
+---
 
 <div align="center">
 
-*Architect. Automate. Secure. Operate.*
+[404x.io](https://www.404x.io) &nbsp;·&nbsp; [GitHub](https://github.com/Jas0n0ss)
+
+<sub>Notes, tools, and experiments from working with infrastructure in production.</sub>
 
 </div>
