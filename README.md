@@ -72,7 +72,9 @@ Selected tools, services, and infrastructure projects. Open the live service or 
 
 <div align="center">
 
-[![Contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=Jas0n0ss&theme=github-compact&hide_border=true&area=true)](https://github.com/Jas0n0ss)
+[![GitHub contribution calendar](https://ghchart.rshah.org/Jas0n0ss)](https://github.com/Jas0n0ss)
+
+<sub>Contribution history · <a href="https://github.com/Jas0n0ss">View on GitHub</a></sub>
 
 </div>
 
