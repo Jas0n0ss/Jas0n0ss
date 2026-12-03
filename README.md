@@ -52,24 +52,21 @@ automation | reliability | infrastructure security
 
 ## Projects
 
-A selection of public tools, technical references, and engineering work. Live services and source repositories are linked where available.
+Selected tools, services, and infrastructure projects. Open the live service or browse the source repository where it is public.
 
-| **Project** | **Description** | **Live** | **Source** |
+| **Project** | **Description** | **Live** | **Repository** |
 |---|---|:---:|:---:|
-| **Kubernetes Handbook** | Practical handbook covering cluster setup, networking, storage, scheduling, troubleshooting, and operations. | [Open](https://k8s.404x.io) | — |
-| **NetScope Toolbox** | Network diagnostics for public IP, geolocation, DNS, RDAP, email authentication, and subnet calculations. | [Open](https://lsp.404x.io) | [GitHub](https://github.com/Jas0n0ss/NetScope) |
-| **OS Image Index** | Catalogue of Windows, Linux, and virtualisation platform images. | [Open](https://os.404x.io) | — |
-| **CarMsg Parking Code** | Multilingual parking QR sticker generator with client-side data handling. | [Open](https://parking.404x.io) | [GitHub](https://github.com/Jas0n0ss/Parking-MSG) |
-| **Certificate Panel** | Certificate issuance and TLS expiry monitoring with authenticated access. | [Open](https://ssl.404x.io) | — |
+| **Kubernetes Handbook** | Chinese-language Kubernetes handbook covering cluster setup, core concepts, networking, storage, and operations. | [Open](https://k8s.404x.io) | Private |
+| **NetScope Toolbox** | Network diagnostics for public IP, geolocation, DNS, RDAP, email authentication, and subnet calculations. | [Open](https://lsp.404x.io) | [Source](https://github.com/Jas0n0ss/NetScope) |
+| **OS Image Index** | Index of official operating-system images for Windows and Linux. | [Open](https://os.404x.io) | Private |
+| **CarMsg Parking Code** | QR-code note generator for parked cars, helping someone contact the vehicle owner. | [Open](https://parking.404x.io) | [Source](https://github.com/Jas0n0ss/Parking-MSG) |
+| **Certificate Panel** | Certificate issuance and expiry monitoring with authenticated access. | [Open](https://ssl.404x.io) | — |
 | **FX Board** | Live exchange-rate reference and multi-currency conversion. | [Open](https://rate.404x.io) | — |
-| **Cloudflare DNS Manager** | Cloudflare zone and DNS record management, including dynamic DNS automation. | — | [GitHub](https://github.com/Jas0n0ss/Cloudflare-DNS-Manager) |
-| **Azure VM Quick Setup** | Bash utility for repeatable Azure virtual-machine provisioning. | — | [GitHub](https://github.com/Jas0n0ss/azvms.sh) |
-| **Docker SQL AG** | Docker-based SQL Server availability-group lab and deployment experiments. | — | [GitHub](https://github.com/Jas0n0ss/Docker-SQL-AG) |
-| **PXE Boot** | Network boot and operating-system deployment tooling. | — | [GitHub](https://github.com/Jas0n0ss/pxeboot) |
-| **ESXi Custom ISO** | VMware ESXi installation-media customisation. | — | [GitHub](https://github.com/Jas0n0ss/exsi-customize-iso) |
-| **Nginx Migration** | Nginx configuration and infrastructure migration work. | — | [GitHub](https://github.com/Jas0n0ss/nginx-migration) |
-| **OpenWrt Theme Scalex** | OpenWrt interface theme and customisation. | — | [GitHub](https://github.com/Jas0n0ss/Openwrt-Theme-Scalex) |
-
+| **LynkCo-Link** | Independent CarPlay receiver project for Lynk & Co vehicles. | — | [Source](https://github.com/Jas0n0ss/LynkCo-Link) |
+| **PXE Boot** | Self-hosted, cross-platform PXE boot server. | — | [Source](https://github.com/Jas0n0ss/pxeboot) |
+| **Cloudflare DNS Manager** | Cloudflare DNS management utility. | — | [Source](https://github.com/Jas0n0ss/Cloudflare-DNS-Manager) |
+| **Hackintosh** | Notes and resources for Hackintosh on Intel and AMD platforms. | — | [Source](https://github.com/Jas0n0ss/Hackintosh) |
+| **ESXi Custom ISO** | Tools and notes for customising ESXi installation media. | — | [Source](https://github.com/Jas0n0ss/exsi-customize-iso) |
 ## Technology
 
 <div align="center">
