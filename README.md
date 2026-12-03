@@ -29,7 +29,7 @@ My work covers the infrastructure lifecycle: translating business and applicatio
 
 I’m particularly interested in the practical engineering challenges behind operating complex systems: infrastructure standardisation, automation, network design, observability, access control, vulnerability management, and recovery planning. I enjoy working across architecture and implementation, helping teams turn operational requirements into systems that are maintainable, secure, and ready to scale.
 
-```text
+```bash
 $ whoami
 Jason Hu — Cloud & Infrastructure Architect
 
