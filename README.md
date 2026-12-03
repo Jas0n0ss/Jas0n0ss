@@ -39,9 +39,10 @@ I use these platforms to explore **PXE network boot, ESXi virtualisation, OS dep
 | **Linux & Infrastructure** | RHEL, Ubuntu, Debian, Windows Server, Virtualization, Performance Tuning |
 | **Platform Engineering** | Kubernetes, Docker, Microservices, Infrastructure as Code, Platform Automation |
 | **DevOps & Automation** | Terraform, Ansible, GitLab CI/CD, Python, Bash, YAML, n8n |
+| **AI & Intelligent Automation** | LLM integrations, AI-assisted engineering workflows, workflow orchestration, intelligent operations |
 | **Cloud & Infrastructure Security** | IAM, PAM, Zero Trust, WAF, NSG, Firewall, Vulnerability Management, Hardening |
 | **SRE & Observability** | Prometheus, Grafana, ELK Stack, Monitoring, Incident Management, Root Cause Analysis |
-| **Networking** | TCP/IP, DNS, Load Balancing, CDN, Cloud Networking, TLS |
+| **Networking** | TCP/IP, DNS, Cloudflare DNS, CDN, WAF, Load Balancing, Cloud Networking, TLS |
 
 ## Projects
 
@@ -63,7 +64,7 @@ Selected tools, services, and infrastructure projects. Open the live service or 
 
 <div align="center">
 
-[![Technologies](https://skillicons.dev/icons?i=azure,kubernetes,docker,terraform,ansible,linux,bash,python,git,github,gitlab,prometheus,grafana,nginx,mysql,redis&perline=8)](https://skillicons.dev)
+[![Technologies](https://skillicons.dev/icons?i=azure,cloudflare,kubernetes,docker,terraform,ansible,linux,bash,python,tensorflow,git,github,gitlab,prometheus,grafana,nginx,mysql,redis&perline=9)](https://skillicons.dev)
 
 </div>
 
