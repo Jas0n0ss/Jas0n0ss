@@ -5,12 +5,10 @@
 
 <div align="center">
 
-<img src="assets/profile-banner.svg" alt="Jason Hu — Cloud & Infrastructure Architect" width="100%" />
-
-<br />
-
 <strong>Cloud & Infrastructure Architect</strong><br />
-<sub>Former Microsoft Engineer · Cloud Platforms · Linux · Platform Engineering · Security</sub>
+<sub>Former Microsoft Engineer · 12+ years in Linux, enterprise infrastructure, cloud architecture and technical operations</sub>
+
+<sub>Cloud architecture / Linux / platform engineering / automation / reliability / infrastructure security</sub>
 
 <a href="https://www.404x.io"><img src="https://img.shields.io/badge/WEB-404x.io-56d6a3?style=flat-square&labelColor=111820" alt="404x.io" /></a>
 <a href="https://github.com/Jas0n0ss"><img src="https://img.shields.io/badge/GITHUB-Jas0n0ss-c9d1d9?style=flat-square&logo=github&logoColor=white&labelColor=111820" alt="GitHub" /></a>
@@ -45,9 +43,9 @@ Selected tools, services, and infrastructure projects. Open the live service or 
 
 | **Project** | **Description** | **Live** | **Repository** |
 |---|---|:---:|:---:|
-| **Kubernetes Handbook** | Chinese-language Kubernetes handbook covering cluster setup, core concepts, networking, storage, and operations. | [Open](https://k8s.404x.io) | Private |
+| **Kubernetes Handbook** | Chinese-language Kubernetes handbook covering cluster setup, core concepts, networking, storage, and operations. | [Open](https://k8s.404x.io) | [Source](https://github.com/Jas0n0ss/k8s-handbook) |
 | **NetScope Toolbox** | Network diagnostics for public IP, geolocation, DNS, RDAP, email authentication, and subnet calculations. | [Open](https://lsp.404x.io) | [Source](https://github.com/Jas0n0ss/NetScope) |
-| **OS Image Index** | Index of official operating-system images for Windows and Linux. | [Open](https://os.404x.io) | Private |
+| **OS Image Index** | Index of official operating-system images for Windows, Linux, and virtualisation platforms. | [Open](https://os.404x.io) | Private |
 | **CarMsg Parking Code** | QR-code note generator for parked cars, helping someone contact the vehicle owner. | [Open](https://parking.404x.io) | [Source](https://github.com/Jas0n0ss/Parking-MSG) |
 | **Certificate Panel** | Certificate issuance and expiry monitoring with authenticated access. | [Open](https://ssl.404x.io) | — |
 | **FX Board** | Live exchange-rate reference and multi-currency conversion. | [Open](https://rate.404x.io) | — |
@@ -56,26 +54,17 @@ Selected tools, services, and infrastructure projects. Open the live service or 
 | **Cloudflare DNS Manager** | Cloudflare DNS management utility. | — | [Source](https://github.com/Jas0n0ss/Cloudflare-DNS-Manager) |
 | **Hackintosh** | Notes and resources for Hackintosh on Intel and AMD platforms. | — | [Source](https://github.com/Jas0n0ss/Hackintosh) |
 | **ESXi Custom ISO** | Tools and notes for customising ESXi installation media. | — | [Source](https://github.com/Jas0n0ss/exsi-customize-iso) |
-## Technology
-
 <div align="center">
 
 [![Technologies](https://skillicons.dev/icons?i=azure,kubernetes,docker,terraform,ansible,linux,bash,python,git,github,gitlab,prometheus,grafana,nginx,mysql,redis&perline=8)](https://skillicons.dev)
 
 </div>
 
-**Cloud:** Microsoft Azure, Tencent Cloud, Alibaba Cloud  
-**Infrastructure:** RHEL, Ubuntu, Debian, Windows Server, VMware  
-**Platform & Automation:** Kubernetes, Docker, Terraform, Ansible, GitLab CI/CD, Python, Bash  
-**Security & Networking:** IAM, PAM, WAF, NSG, firewalls, DNS, load balancing, vulnerability management  
-**Observability:** Prometheus, Grafana, ELK Stack
-
 ## GitHub Activity
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=Jas0n0ss&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub statistics" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jas0n0ss&layout=compact&hide_border=true&theme=transparent&langs_count=6" alt="Most used languages" />
+[![Contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=Jas0n0ss&theme=github-compact&hide_border=true&area=true)](https://github.com/Jas0n0ss)
 
 </div>
 
