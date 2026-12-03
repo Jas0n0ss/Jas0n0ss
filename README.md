@@ -5,6 +5,8 @@
 
 <div align="center">
 
+<img src="assets/profile-banner.svg" alt="Jason Hu — Cloud & Infrastructure Architect" width="100%" />
+
 # Hi, I'm Jason Hu 👋
 
 ### Cloud & Infrastructure Architect
