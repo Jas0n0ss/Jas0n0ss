@@ -1,6 +1,6 @@
 <!--
   Jason Hu | GitHub Profile
-  Personal engineering notes and projects: https://www.404x.io
+  Engineering portfolio: https://www.404x.io
 -->
 
 <div align="center">
@@ -23,11 +23,11 @@
 
 ## About
 
-I'm a cloud and infrastructure architect with **12+ years of experience** spanning Linux engineering, enterprise infrastructure, cloud services, and technical operations. My background includes engineering and customer-facing roles at **Microsoft**, followed by cloud and infrastructure work with **G42** and **Momentum**.
+I'm a **Cloud & Infrastructure Architect with 12+ years of experience** across Linux engineering, enterprise infrastructure, cloud architecture, and technical operations. My professional background includes engineering and customer-facing roles at **Microsoft**, followed by cloud and infrastructure work with **G42** and **Momentum**.
 
-I work across the full infrastructure lifecycle: understanding business and application requirements, shaping architecture, building and migrating platforms, improving security, and supporting production operations. My hands-on experience is rooted in Linux and Microsoft Azure, with additional exposure to Tencent Cloud and Alibaba Cloud.
+My work covers the infrastructure lifecycle: translating business and application requirements into technical designs, building and migrating platforms, improving security and reliability, and supporting production environments. I have hands-on experience with Microsoft Azure and Linux-based infrastructure, alongside Tencent Cloud, Alibaba Cloud, Kubernetes, and container platforms.
 
-A recurring part of my work is making complex environments easier to operate: standardising infrastructure, automating routine tasks, improving observability, reducing operational risk, and designing systems that can recover cleanly when things fail. I’m particularly interested in the boundary between cloud architecture, platform engineering, SRE, and infrastructure security.
+I’m particularly interested in the practical engineering challenges behind operating complex systems: infrastructure standardisation, automation, network design, observability, access control, vulnerability management, and recovery planning. I enjoy working across architecture and implementation, helping teams turn operational requirements into systems that are maintainable, secure, and ready to scale.
 
 ```text
 $ whoami
@@ -38,34 +38,39 @@ cloud architecture | linux | platform engineering
 automation | reliability | infrastructure security
 ```
 
-## 404x.io — Project Index
+## Core Expertise
 
-A collection of practical tools, technical references, and small services built around infrastructure, networking, operations, and everyday engineering needs.
+| **Domain** | **Technologies & Focus Areas** |
+| ----------------------------------- | ------------------------------------------------------------------------------------ |
+| **Cloud & Architecture** | Microsoft Azure, Tencent Cloud, Alibaba Cloud, Hybrid Cloud, Cloud Migration, HA/DR |
+| **Linux & Infrastructure** | RHEL, Ubuntu, Debian, Windows Server, Virtualization, Performance Tuning |
+| **Platform Engineering** | Kubernetes, Docker, Microservices, Infrastructure as Code, Platform Automation |
+| **DevOps & Automation** | Terraform, Ansible, GitLab CI/CD, Python, Bash, YAML, n8n |
+| **Cloud & Infrastructure Security** | IAM, PAM, Zero Trust, WAF, NSG, Firewall, Vulnerability Management, Hardening |
+| **SRE & Observability** | Prometheus, Grafana, ELK Stack, Monitoring, Incident Management, Root Cause Analysis |
+| **Networking** | TCP/IP, DNS, Load Balancing, CDN, Cloud Networking, TLS |
 
-| Project | Description | |
-|---|---|:---:|
-| **Kubernetes Handbook** | A structured reference for cluster setup, networking, storage, scheduling, troubleshooting, and day-to-day Kubernetes operations. | [OPEN](https://k8s.404x.io) |
-| **NetScope Toolbox** | Network and domain diagnostics covering public IP, geolocation, DNS-over-HTTPS, RDAP, email authentication, and subnet calculations. | [OPEN](https://lsp.404x.io) |
-| **OS Image Index** | A curated index of operating-system images for Windows, Linux, and virtualisation platforms. | [OPEN](https://os.404x.io) |
-| **CarMsg Parking Code** | Generates multilingual parking QR stickers so a vehicle owner can be contacted by call or message. Data handling is designed around client-side generation. | [OPEN](https://parking.404x.io) |
-| **Certificate Panel** | A focused interface for certificate issuance and TLS certificate-expiry monitoring, with access protected by HTTP Basic Authentication. | [OPEN](https://ssl.404x.io) |
-| **FX Board** | Live exchange-rate reference and quick multi-currency conversion for travel and cross-border payments. | [OPEN](https://rate.404x.io) |
+## Projects
 
-## Code & Engineering
+A selection of public tools, technical references, and engineering work. Live services and source repositories are linked where available.
 
-Selected repositories covering infrastructure automation, cloud tooling, deployment, and systems engineering.
+| **Project** | **Description** | **Live** | **Source** |
+|---|---|:---:|:---:|
+| **Kubernetes Handbook** | Practical handbook covering cluster setup, networking, storage, scheduling, troubleshooting, and operations. | [Open](https://k8s.404x.io) | — |
+| **NetScope Toolbox** | Network diagnostics for public IP, geolocation, DNS, RDAP, email authentication, and subnet calculations. | [Open](https://lsp.404x.io) | [GitHub](https://github.com/Jas0n0ss/NetScope) |
+| **OS Image Index** | Catalogue of Windows, Linux, and virtualisation platform images. | [Open](https://os.404x.io) | — |
+| **CarMsg Parking Code** | Multilingual parking QR sticker generator with client-side data handling. | [Open](https://parking.404x.io) | [GitHub](https://github.com/Jas0n0ss/Parking-MSG) |
+| **Certificate Panel** | Certificate issuance and TLS expiry monitoring with authenticated access. | [Open](https://ssl.404x.io) | — |
+| **FX Board** | Live exchange-rate reference and multi-currency conversion. | [Open](https://rate.404x.io) | — |
+| **Cloudflare DNS Manager** | Cloudflare zone and DNS record management, including dynamic DNS automation. | — | [GitHub](https://github.com/Jas0n0ss/Cloudflare-DNS-Manager) |
+| **Azure VM Quick Setup** | Bash utility for repeatable Azure virtual-machine provisioning. | — | [GitHub](https://github.com/Jas0n0ss/azvms.sh) |
+| **Docker SQL AG** | Docker-based SQL Server availability-group lab and deployment experiments. | — | [GitHub](https://github.com/Jas0n0ss/Docker-SQL-AG) |
+| **PXE Boot** | Network boot and operating-system deployment tooling. | — | [GitHub](https://github.com/Jas0n0ss/pxeboot) |
+| **ESXi Custom ISO** | VMware ESXi installation-media customisation. | — | [GitHub](https://github.com/Jas0n0ss/exsi-customize-iso) |
+| **Nginx Migration** | Nginx configuration and infrastructure migration work. | — | [GitHub](https://github.com/Jas0n0ss/nginx-migration) |
+| **OpenWrt Theme Scalex** | OpenWrt interface theme and customisation. | — | [GitHub](https://github.com/Jas0n0ss/Openwrt-Theme-Scalex) |
 
-| Repository | Area | |
-|---|---|:---:|
-| [Cloudflare DNS Manager](https://github.com/Jas0n0ss/Cloudflare-DNS-Manager) | Cloudflare API, DNS records, DDNS, containerised deployment | [CODE](https://github.com/Jas0n0ss/Cloudflare-DNS-Manager) |
-| [Azure VM Quick Setup](https://github.com/Jas0n0ss/azvms.sh) | Azure CLI, Bash, repeatable VM provisioning | [CODE](https://github.com/Jas0n0ss/azvms.sh) |
-| [Docker SQL AG](https://github.com/Jas0n0ss/Docker-SQL-AG) | Docker and SQL Server availability-group lab | [CODE](https://github.com/Jas0n0ss/Docker-SQL-AG) |
-| [PXE Boot](https://github.com/Jas0n0ss/pxeboot) | Network boot and operating-system deployment | [CODE](https://github.com/Jas0n0ss/pxeboot) |
-| [ESXi Custom ISO](https://github.com/Jas0n0ss/exsi-customize-iso) | VMware ESXi installation-media customisation | [CODE](https://github.com/Jas0n0ss/exsi-customize-iso) |
-| [Nginx Migration](https://github.com/Jas0n0ss/nginx-migration) | Nginx configuration and migration work | [CODE](https://github.com/Jas0n0ss/nginx-migration) |
-| [OpenWrt Theme Scalex](https://github.com/Jas0n0ss/Openwrt-Theme-Scalex) | OpenWrt interface customisation | [CODE](https://github.com/Jas0n0ss/Openwrt-Theme-Scalex) |
-
-## Technical Stack
+## Technology
 
 <div align="center">
 
@@ -94,6 +99,6 @@ Selected repositories covering infrastructure automation, cloud tooling, deploym
 
 [404x.io](https://www.404x.io) &nbsp;·&nbsp; [GitHub](https://github.com/Jas0n0ss)
 
-<sub>Notes, tools, and experiments from working with infrastructure in production.</sub>
+<sub>Engineering notes, tools, and experiments from real-world infrastructure work.</sub>
 
 </div>
