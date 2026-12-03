@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img" aria-labelledby="title desc">
+<title id="title">Jason Hu — Cloud and Infrastructure Architect</title>
+<desc id="desc">A dark navy cloud infrastructure banner with connected cloud, Kubernetes, database, security, and data center symbols.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#061329"/><stop offset=".55" stop-color="#071d3b"/><stop offset="1" stop-color="#020817"/></linearGradient>
+  <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#63e4ff"/><stop offset="1" stop-color="#1675ff"/></linearGradient>
+  <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#123b68" stop-opacity=".95"/><stop offset="1" stop-color="#071b34" stop-opacity=".9"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#2d78b8" stroke-opacity=".14" stroke-width="1"/></pattern>
+</defs>
+<rect width="1600" height="420" rx="24" fill="url(#bg)"/><rect width="1600" height="420" rx="24" fill="url(#grid)"/>
+<g fill="none" stroke="#168cff" stroke-opacity=".42" stroke-width="2">
+ <path d="M660 210L850 130L1050 180L1240 90L1450 170"/><path d="M710 320L900 250L1080 310L1290 230L1510 300"/>
+ <path d="M850 130L900 250M1050 180L1080 310M1240 90L1290 230M1450 170L1510 300"/>
+</g>
+<g fill="#54d9ff" filter="url(#glow)"><circle cx="660" cy="210" r="4"/><circle cx="850" cy="130" r="4"/><circle cx="1050" cy="180" r="4"/><circle cx="1240" cy="90" r="4"/><circle cx="1450" cy="170" r="4"/><circle cx="710" cy="320" r="4"/><circle cx="900" cy="250" r="4"/><circle cx="1080" cy="310" r="4"/><circle cx="1290" cy="230" r="4"/><circle cx="1510" cy="300" r="4"/></g>
+<g transform="translate(930 35)" filter="url(#glow)">
+ <path d="M80 145c-42 0-68-23-68-56 0-30 23-52 54-55 13-35 43-55 80-55 43 0 77 28 85 68 31 3 53 25 53 53 0 27-23 45-58 45Z" fill="#0b3e72" fill-opacity=".9" stroke="url(#blue)" stroke-width="4"/>
+ <path d="M104 151v62m42-62v62m42-62v62" stroke="#49d9ff" stroke-width="3" stroke-opacity=".8"/>
+</g>
+<g transform="translate(1140 230)">
+ <rect x="0" y="0" width="58" height="118" rx="7" fill="url(#panel)" stroke="#2aa9ff" stroke-width="2"/>
+ <rect x="72" y="-22" width="58" height="140" rx="7" fill="url(#panel)" stroke="#2aa9ff" stroke-width="2"/>
+ <rect x="144" y="12" width="58" height="106" rx="7" fill="url(#panel)" stroke="#2aa9ff" stroke-width="2"/>
+ <g fill="#42d7ff"><path d="M12 18h34v5H12zm0 18h34v5H12zm0 18h34v5H12zm0 18h34v5H12zm72-72h34v5H84zm0 18h34v5H84zm0 18h34v5H84zm0 18h34v5H84zm0 18h34v5H84zm72 4h34v5h-34zm0 18h34v5h-34z"/></g>
+</g>
+<g transform="translate(790 92)" stroke="#54d9ff" stroke-width="3" fill="#0a2a4c">
+ <path d="M0 0h74l22 22v74H22L0 74Z" opacity=".9"/><ellipse cx="48" cy="36" rx="21" ry="8"/><path d="M27 36v30c0 10 42 10 42 0V36M27 50c0 10 42 10 42 0"/>
+</g>
+<g transform="translate(1370 70)" stroke="#54d9ff" stroke-width="3" fill="#0a2a4c"><path d="M35 0 68 18v38L35 75 2 56V18Z"/><path d="M35 18 51 27v20L35 56 19 47V27Z"/><path d="M35 28v18m-9-13 18 10m0-10L26 43"/></g>
+<g transform="translate(1370 285)" stroke="#54d9ff" stroke-width="3" fill="#0a2a4c"><path d="M35 0 68 18v38L35 75 2 56V18Z"/><path d="M35 17 51 23v15c0 12-9 19-16 23-7-4-16-11-16-23V23Z"/><path d="m27 38 6 6 12-14"/></g>
+<g font-family="Inter,Segoe UI,Arial,sans-serif" fill="#f3f8ff">
+ <text x="82" y="142" font-size="24" font-weight="600" letter-spacing="5" fill="#75dfff">CLOUD · PLATFORM · SECURITY</text>
+ <text x="78" y="218" font-size="68" font-weight="750" letter-spacing="-2">JASON HU</text>
+ <text x="82" y="267" font-size="27" font-weight="500" fill="#a8d9ff">Cloud &amp; Infrastructure Architect</text>
+ <text x="82" y="318" font-size="19" fill="#8baacb">Enterprise Cloud  /  Platform Engineering  /  DevSecOps  /  SRE</text>
+</g>
+<path d="M82 350H600" stroke="url(#blue)" stroke-width="3" opacity=".8"/>
+<g fill="#6ddcff"><circle cx="82" cy="350" r="5"/><circle cx="600" cy="350" r="5"/></g>
+</svg>
