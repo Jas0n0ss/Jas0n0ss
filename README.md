@@ -12,8 +12,6 @@
 <strong>Cloud & Infrastructure Architect</strong><br />
 <sub>Former Microsoft Engineer · Cloud Platforms · Linux · Platform Engineering · Security</sub>
 
-<br /><br />
-
 <a href="https://www.404x.io"><img src="https://img.shields.io/badge/WEB-404x.io-56d6a3?style=flat-square&labelColor=111820" alt="404x.io" /></a>
 <a href="https://github.com/Jas0n0ss"><img src="https://img.shields.io/badge/GITHUB-Jas0n0ss-c9d1d9?style=flat-square&logo=github&logoColor=white&labelColor=111820" alt="GitHub" /></a>
 
