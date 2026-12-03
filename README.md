@@ -25,6 +25,12 @@ My work covers the infrastructure lifecycle: translating business and applicatio
 
 I’m particularly interested in the practical engineering challenges behind operating complex systems: infrastructure standardisation, automation, network design, observability, access control, vulnerability management, and recovery planning. I enjoy working across architecture and implementation, helping teams turn operational requirements into systems that are maintainable, secure, and ready to scale.
 
+## Homelab & DIY
+
+Outside enterprise environments, I enjoy building, repurposing, and experimenting with hardware and self-hosted infrastructure. My hands-on lab has included **Raspberry Pi, NanoPi R2S, Intel J1900 systems, Dell PowerEdge R720, and Lenovo mini PCs**.
+
+I use these platforms to explore **PXE network boot, ESXi virtualisation, OS deployment and imaging, network appliances, and self-hosted services**. The tools and software I experiment with are also reflected in the [OS Image Index](https://os.404x.io), which brings together many of the operating systems and utilities I use or evaluate.
+
 ## Core Expertise
 
 | **Domain** | **Technologies & Focus Areas** |
@@ -54,6 +60,7 @@ Selected tools, services, and infrastructure projects. Open the live service or 
 | **Cloudflare DNS Manager** | Cloudflare DNS management utility. | — | [Source](https://github.com/Jas0n0ss/Cloudflare-DNS-Manager) |
 | **Hackintosh** | Notes and resources for Hackintosh on Intel and AMD platforms. | — | [Source](https://github.com/Jas0n0ss/Hackintosh) |
 | **ESXi Custom ISO** | Tools and notes for customising ESXi installation media. | — | [Source](https://github.com/Jas0n0ss/exsi-customize-iso) |
+
 <div align="center">
 
 [![Technologies](https://skillicons.dev/icons?i=azure,kubernetes,docker,terraform,ansible,linux,bash,python,git,github,gitlab,prometheus,grafana,nginx,mysql,redis&perline=8)](https://skillicons.dev)
