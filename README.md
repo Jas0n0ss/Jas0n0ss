@@ -1,101 +1,68 @@
-<!--
-  GitHub Profile README
-  Repository: https://github.com/Jas0n0ss/Jas0n0ss
--->
+<!-- Profile README: concise project directory for 404x.io -->
 
 <div align="center">
 
 <img src="assets/profile-banner.svg" alt="Jason Hu — Cloud & Infrastructure Architect" width="100%" />
 
-# Hi, I'm Jason Hu 👋
+### Jason Hu
+**Cloud & Infrastructure Architect · Former Microsoft Engineer**
 
-### Cloud & Infrastructure Architect
+Enterprise Cloud · Platform Engineering · Infrastructure · Security
 
-**Enterprise Cloud · Platform Engineering · DevSecOps · SRE**
-
-Building scalable, resilient, automated, and secure technology platforms.
-
-[![Website](https://img.shields.io/badge/Website-msfts.org-0A66C2?style=flat&logo=googlechrome&logoColor=white)](https://www.404x.io)
+[![Website](https://img.shields.io/badge/Website-404x.io-20C997?style=flat&logo=googlechrome&logoColor=white)](https://www.404x.io)
 [![GitHub](https://img.shields.io/badge/GitHub-Jas0n0ss-181717?style=flat&logo=github)](https://github.com/Jas0n0ss)
 
 </div>
 
 ---
 
-## About Me
+12+ years across Linux infrastructure, cloud architecture, and enterprise IT operations. Experience spanning Microsoft, G42, and Momentum — designing and operating secure, resilient cloud and infrastructure platforms.
 
-I'm a **Cloud & Infrastructure Architect with 10+ years of experience** across Linux infrastructure, enterprise cloud platforms, architecture, and IT operations.
+**Focus:** Azure & multi-cloud · Linux · Kubernetes · Platform Engineering · Automation · Cloud Security · SRE
 
-My career includes experience with **Microsoft, G42, and Momentum**, working across cloud services, infrastructure engineering, technical operations, and security. I focus on turning complex infrastructure requirements into practical platforms that are reliable, secure, observable, and maintainable.
-
-I work across **hybrid and multi-cloud environments**, with hands-on experience in Microsoft Azure, Tencent Cloud, Alibaba Cloud, Linux, Kubernetes, automation, and infrastructure security. I enjoy combining architecture thinking with engineering execution—from design and migration to automation and production operations.
-
-**What drives my work:** reliable systems, repeatable automation, security by design, and technology that delivers measurable business value.
-
-## Core Expertise
-
-| Domain | Technologies & Focus Areas |
-|---|---|
-| **Cloud & Architecture** | Microsoft Azure, Tencent Cloud, Alibaba Cloud, Hybrid Cloud, Cloud Migration, HA/DR |
-| **Linux & Infrastructure** | RHEL, Ubuntu, Debian, Windows Server, Virtualization, Performance Tuning |
-| **Platform Engineering** | Kubernetes, Docker, Microservices, Infrastructure as Code, Platform Automation |
-| **DevOps & Automation** | Terraform, Ansible, GitLab CI/CD, Python, Bash, YAML, n8n |
-| **Cloud & Infrastructure Security** | IAM, PAM, Zero Trust, WAF, NSG, Firewall, Vulnerability Management, Hardening |
-| **SRE & Observability** | Prometheus, Grafana, ELK Stack, Monitoring, Incident Management, Root Cause Analysis |
-| **Networking** | TCP/IP, DNS, Load Balancing, CDN, Cloud Networking, TLS |
-
-## Featured Projects
-
-A selection of practical tools and engineering projects:
-
-### [NetScope](https://github.com/Jas0n0ss/NetScope)
-Modern network, email, and website diagnostics dashboard. Includes IP and DNS lookup, SMTP/TLS diagnostics, security-header inspection, subnet tools, and bilingual UI.
-
-### [Cloudflare DNS Manager](https://github.com/Jas0n0ss/Cloudflare-DNS-Manager)
-Web-based Cloudflare DNS management with zone and record management, support for common DNS record types, and Dynamic DNS (DDNS).
-
-### [Parking-MSG](https://github.com/Jas0n0ss/Parking-MSG)
-Privacy-first, static parking QR-code generator. Supports international phone numbers, multilingual outputs, printable vehicle stickers, and client-side data handling.
-
-### [azvms.sh](https://github.com/Jas0n0ss/azvms.sh)
-A lightweight shell utility for quickly setting up Azure virtual machines for demos and lab environments.
-
-## Technology Stack
+## 404x.io — Projects
 
 <div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=azure,kubernetes,docker,terraform,ansible,linux,bash,python,git,github,gitlab,prometheus,grafana,nginx,mysql,redis&perline=8)](https://skillicons.dev)
+| | Project | Description | Live |
+|:--:|---|---|:--:|
+| ☸️ | **Kubernetes Handbook** | Practical Kubernetes guide, labs, networking, storage and operations. | [k8s.404x.io](https://k8s.404x.io) |
+| 🌐 | **NetScope Toolbox** | IP, geolocation, DNS, RDAP, email diagnostics and subnet tools. | [lsp.404x.io](https://lsp.404x.io) |
+| 💿 | **OS Image Index** | Windows, Linux and virtualization OS image catalogue. | [os.404x.io](https://os.404x.io) |
+| 🚗 | **CarMsg Parking Code** | Multilingual parking QR stickers with privacy-first, client-side generation. | [parking.404x.io](https://parking.404x.io) |
+| 🔐 | **Certificate Panel** | TLS certificate issuance and expiry monitoring. | [ssl.404x.io](https://ssl.404x.io) |
+| 💱 | **FX Board** | Live exchange rates and multi-currency conversion. | [rate.404x.io](https://rate.404x.io) |
 
 </div>
 
-**Also working with:** Tencent Cloud · Alibaba Cloud · RHEL · ELK Stack · Cloudflare · Azure Networking · IAM/PAM · n8n
+## Engineering Projects
 
-## GitHub Analytics
+| | Project | Stack / Area | Repository |
+|:--:|---|---|:--:|
+| ☁️ | **Cloudflare DNS Manager** | Cloudflare API · DNS · DDNS · Docker | [Source](https://github.com/Jas0n0ss/Cloudflare-DNS-Manager) |
+| ⚙️ | **Azure VM Quick Setup** | Azure CLI · Bash · Linux | [Source](https://github.com/Jas0n0ss/azvms.sh) |
+| 🐳 | **Docker SQL AG** | Docker · SQL Server · Availability Groups | [Source](https://github.com/Jas0n0ss/Docker-SQL-AG) |
+| 📡 | **PXE Boot** | Network boot · OS deployment | [Source](https://github.com/Jas0n0ss/pxeboot) |
+| 🧰 | **ESXi Custom ISO** | VMware · ISO customization | [Source](https://github.com/Jas0n0ss/exsi-customize-iso) |
+| 🔧 | **Nginx Migration** | Nginx · Infrastructure migration | [Source](https://github.com/Jas0n0ss/nginx-migration) |
+| 🎨 | **OpenWrt Theme Scalex** | OpenWrt · UI customization | [Source](https://github.com/Jas0n0ss/Openwrt-Theme-Scalex) |
+
+## Technology
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Jas0n0ss&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true" alt="Jason's GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jas0n0ss&layout=compact&hide_border=true&langs_count=8" alt="Most used languages" />
-
-<img src="https://streak-stats.demolab.com?user=Jas0n0ss&hide_border=true" alt="GitHub contribution streak" />
+[![Stack](https://skillicons.dev/icons?i=azure,kubernetes,docker,terraform,ansible,linux,bash,python,git,github,gitlab,prometheus,grafana,nginx,mysql,redis&perline=8)](https://skillicons.dev)
 
 </div>
 
-## Engineering Principles
+**Also:** Tencent Cloud · Alibaba Cloud · RHEL · ELK · Cloudflare · IAM/PAM · WAF · n8n
 
-- **Architecture first** — design for resilience, scalability, and long-term operability.
-- **Automate by default** — make infrastructure changes repeatable, traceable, and consistent.
-- **Security by design** — build identity, access, and protection into every layer.
-- **Operate with evidence** — use observability and data to improve reliability.
-- **Keep learning** — experiment, document, and share practical engineering knowledge.
+## Connect
 
-## Let's Connect
-
-- 🌐 Website: [www.404x.io](https://www.404x.io)
-- 💻 GitHub: [@Jas0n0ss](https://github.com/Jas0n0ss)
+[🌐 404x.io](https://www.404x.io) · [💻 GitHub](https://github.com/Jas0n0ss)
 
 <div align="center">
 
-**Build it to scale. Automate it intelligently. Secure it by design. Operate it reliably.**
+*Architect. Automate. Secure. Operate.*
 
 </div>
