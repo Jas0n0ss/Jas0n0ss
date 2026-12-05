@@ -31,19 +31,6 @@ Outside enterprise environments, I enjoy building, repurposing, and experimentin
 
 I use these platforms to explore **PXE network boot, ESXi virtualisation, OS deployment and imaging, network appliances, and self-hosted services**. The tools and software I experiment with are also reflected in the [OS Image Index](https://os.404x.io), which brings together many of the operating systems and utilities I use or evaluate.
 
-## Core Expertise
-
-| **Domain** | **Technologies & Focus Areas** |
-| ----------------------------------- | ------------------------------------------------------------------------------------ |
-| **Cloud & Architecture** | Microsoft Azure, Tencent Cloud, Alibaba Cloud, Hybrid Cloud, Cloud Migration, HA/DR |
-| **Linux & Infrastructure** | RHEL, Ubuntu, Debian, Windows Server, Virtualization, Performance Tuning |
-| **Platform Engineering** | Kubernetes, Docker, Microservices, Infrastructure as Code, Platform Automation |
-| **DevOps & Automation** | Terraform, Ansible, GitLab CI/CD, Python, Bash, YAML, n8n |
-| **AI & Intelligent Automation** | LLM integrations, AI-assisted engineering workflows, workflow orchestration, intelligent operations |
-| **Cloud & Infrastructure Security** | IAM, PAM, Zero Trust, WAF, NSG, Firewall, Vulnerability Management, Hardening |
-| **SRE & Observability** | Prometheus, Grafana, ELK Stack, Monitoring, Incident Management, Root Cause Analysis |
-| **Networking** | TCP/IP, DNS, Cloudflare DNS, CDN, WAF, Load Balancing, Cloud Networking, TLS |
-
 ## Projects
 
 A focused selection of current engineering work across AI platforms, cloud applications, Kubernetes, and self-hosted infrastructure.
@@ -56,6 +43,19 @@ A focused selection of current engineering work across AI platforms, cloud appli
 | **Kubernetes Handbook** | Chinese-language Kubernetes engineering handbook covering cluster deployment, networking, storage, security, operations and hands-on labs. | [Open](https://k8s.404x.io) | [Source](https://github.com/Jas0n0ss/k8s-handbook) |
 | **PXE Boot** | Self-hosted, cross-platform PXE boot server with ProxyDHCP, TFTP, HTTP boot menu, web console and multi-platform builds. | — | [Source](https://github.com/Jas0n0ss/pxeboot) |
 | **OS Image Index** | Searchable index of official Windows, Linux, virtualisation and network-platform images and packages. | [Open](https://os.404x.io) | Private |
+
+## Core Expertise
+
+| **Domain** | **Technologies & Focus Areas** |
+| ----------------------------------- | ------------------------------------------------------------------------------------ |
+| **Cloud & Architecture** | Microsoft Azure, Tencent Cloud, Alibaba Cloud, Hybrid Cloud, Cloud Migration, HA/DR |
+| **Linux & Infrastructure** | RHEL, Ubuntu, Debian, Windows Server, Virtualization, Performance Tuning |
+| **Platform Engineering** | Kubernetes, Docker, Microservices, Infrastructure as Code, Platform Automation |
+| **DevOps & Automation** | Terraform, Ansible, GitLab CI/CD, Python, Bash, YAML, n8n |
+| **AI & Intelligent Automation** | LLM integrations, AI-assisted engineering workflows, workflow orchestration, intelligent operations |
+| **Cloud & Infrastructure Security** | IAM, PAM, Zero Trust, WAF, NSG, Firewall, Vulnerability Management, Hardening |
+| **SRE & Observability** | Prometheus, Grafana, ELK Stack, Monitoring, Incident Management, Root Cause Analysis |
+| **Networking** | TCP/IP, DNS, Cloudflare DNS, CDN, WAF, Load Balancing, Cloud Networking, TLS |
 
 <div align="center">
 
