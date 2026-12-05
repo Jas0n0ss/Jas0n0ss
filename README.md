@@ -46,27 +46,16 @@ I use these platforms to explore **PXE network boot, ESXi virtualisation, OS dep
 
 ## Projects
 
-A selection of recently active engineering work, alongside tools and infrastructure projects. Repository visibility is shown explicitly; private projects link to their live service only where one is available.
+A focused selection of current engineering work across AI platforms, cloud applications, Kubernetes, and self-hosted infrastructure.
 
 | **Project** | **Description** | **Live** | **Repository** |
 |---|---|:---:|:---:|
 | **Aether AI Platform** | Self-hosted model gateway and Agent orchestration platform; FastAPI, LiteLLM, Keycloak, Next.js and Docker Compose. Development preview. | — | [Source](https://github.com/Jas0n0ss/aether-ai-platform) |
 | **InboxHQ** | Cloudflare-based multi-domain email and file workbench with AI-assisted mail workflows, provider failover, and optional IMAP/SMTP gateway. | — | [Source](https://github.com/Jas0n0ss/InboxHQ) |
-| **Cloud-Emails** | Serverless email and R2 file workbench built on Cloudflare Workers, D1, R2 and Resend, with inbound security and multi-provider AI features. | — | Private |
+| **404x.io** | Personal engineering site and service hub for technical tools, documentation, and self-hosted experiments. | [Open](https://www.404x.io) | Private |
 | **Kubernetes Handbook** | Chinese-language Kubernetes engineering handbook covering cluster deployment, networking, storage, security, operations and hands-on labs. | [Open](https://k8s.404x.io) | [Source](https://github.com/Jas0n0ss/k8s-handbook) |
 | **PXE Boot** | Self-hosted, cross-platform PXE boot server with ProxyDHCP, TFTP, HTTP boot menu, web console and multi-platform builds. | — | [Source](https://github.com/Jas0n0ss/pxeboot) |
 | **OS Image Index** | Searchable index of official Windows, Linux, virtualisation and network-platform images and packages. | [Open](https://os.404x.io) | Private |
-| **Azure Xray VPN (Terraform)** | Terraform-based Azure deployment for Xray-core with configurable VMs, VLESS/REALITY, cloud-init and deployment scripts. | — | Private |
-| **Azure VM Setup (azvms.sh)** | Shell-based quick setup and configuration helper for Azure virtual machines. | — | [Source](https://github.com/Jas0n0ss/azvms.sh) |
-| **Docker SQL AG** | Docker-based SQL Server Always On availability group lab and deployment notes. | — | [Source](https://github.com/Jas0n0ss/Docker-SQL-AG) |
-| **NetScope Toolbox** | Network diagnostics for public IP, geolocation, DNS, RDAP, email authentication, and subnet calculations. | [Open](https://lsp.404x.io) | [Source](https://github.com/Jas0n0ss/NetScope) |
-| **CarMsg Parking Code** | QR-code note generator for parked cars, helping someone contact the vehicle owner. | [Open](https://parking.404x.io) | [Source](https://github.com/Jas0n0ss/Parking-MSG) |
-| **Certificate Panel** | Certificate issuance and expiry monitoring with authenticated access. | [Open](https://ssl.404x.io) | — |
-| **FX Board** | Live exchange-rate reference and multi-currency conversion. | [Open](https://rate.404x.io) | — |
-| **LynkCo-Link** | Independent CarPlay receiver project for Lynk & Co vehicles. | — | [Source](https://github.com/Jas0n0ss/LynkCo-Link) |
-| **Cloudflare DNS Manager** | Cloudflare DNS management utility. | — | [Source](https://github.com/Jas0n0ss/Cloudflare-DNS-Manager) |
-| **Hackintosh** | Notes and resources for Hackintosh on Intel and AMD platforms. | — | [Source](https://github.com/Jas0n0ss/Hackintosh) |
-| **ESXi Custom ISO** | Tools and notes for customising ESXi installation media. | — | [Source](https://github.com/Jas0n0ss/exsi-customize-iso) |
 
 <div align="center">
 
